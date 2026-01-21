@@ -1,0 +1,38 @@
+/* Content script styles - minimal overlay for LinkedIn */
+
+/* Notification toast when connecting */
+.lcc-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 12px 20px;
+  background: rgba(15, 15, 20, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 119, 181, 0.3);
+  border-radius: 10px;
+  color: #e8e8ed;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13px;
+  z-index: 999999;
+  animation: lcc-slide-in 0.3s ease;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.lcc-toast.success {
+  border-color: rgba(0, 214, 143, 0.3);
+}
+
+.lcc-toast.error {
+  border-color: rgba(255, 61, 113, 0.3);
+}
+
+@keyframes lcc-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
