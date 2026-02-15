@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+package-lock.json
+
+# Build artifacts
+dist/
+*.zip
+*.crx
+*.pem
+
+# Setup script (not part of the extension)
+setup-git.ps1
