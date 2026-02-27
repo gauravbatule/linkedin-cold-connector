@@ -16,7 +16,7 @@ A Chrome extension that auto-connects with LinkedIn profiles sourced from Google
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/linkedin-cold-connector.git
+   git clone https://github.com/gauravbatule/linkedin-cold-connector.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable **Developer mode** (toggle in the top-right corner)
@@ -72,6 +72,10 @@ A Chrome extension that auto-connects with LinkedIn profiles sourced from Google
     ├── icon48.png
     └── icon128.png
 ```
+
+## Author
+
+Created by **[Gaurav Batule](https://www.linkedin.com/in/gaurav-batule/)**
 
 ## Disclaimer
 

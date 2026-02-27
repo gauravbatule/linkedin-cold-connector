@@ -3,6 +3,8 @@
   "name": "LinkedIn Cold Connector",
   "version": "1.0.0",
   "description": "Auto-connect with LinkedIn profiles from Google Sheets — send connection requests without a note.",
+  "author": "Gaurav Batule",
+  "homepage_url": "https://www.linkedin.com/in/gaurav-batule/",
   "permissions": [
     "activeTab",
     "storage",
